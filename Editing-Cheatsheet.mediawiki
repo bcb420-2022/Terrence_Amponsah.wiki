@@ -1,0 +1,33 @@
+WikiMedia Useful Symbols and functions:
+{| class="wikitable" 
+|-
+! Symbol
+! Result
+|-
+| *
+| Bullet List
+|-
+| 1. 2. 3. ... N.
+| Numbered List.
+|-
+| ;
+| Term
+|-
+| :
+| Definition
+|-
+| <tag> </tag>
+| html tag
+|-
+| <tt> <tt>
+| typewriter font html tag
+|-
+| <string>
+| strikeout
+|-
+| <u>
+| Underline
+|-
+| =
+| surrounding = signs make a section.
+|}
