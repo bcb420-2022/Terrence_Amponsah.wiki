@@ -22,10 +22,10 @@ WikiMedia Useful Symbols and functions:
 | < tt > < tt >
 | typewriter font html tag
 |-
-| \l string\g
+| < string >
 | strikeout
 |-
-| <u>
+| < u >
 | Underline
 |-
 | =
