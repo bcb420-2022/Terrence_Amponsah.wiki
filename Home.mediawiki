@@ -1,8 +1,12 @@
 <h1> BCB420 Wiki Page </h1>
 <h2> Terrence Amponsah </h2>
 
-<h3> Personal Info: </h3>
+<h3> Personal Info. </h3>
 * Name: Terrence Amponsah
 * Program: Bioinformatics and Computational Biology Specialist
-* Year: 3rd
+* Year: 4th
 * Email: terrence.amponsah@mail.utoronto.ca
+
+<h3>Course Links </h3>
+<a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/Journal">Journal</a>
+<a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/Insights">Insights</a>
