@@ -10,10 +10,10 @@ WikiMedia Useful Symbols and functions:
 | 1. 2. 3. ... N.
 | Numbered List.
 |-
-| ;
+| ;;
 | Term
 |-
-| :
+| ::
 | Definition
 |-
 | <>
