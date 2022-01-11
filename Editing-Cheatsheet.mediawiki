@@ -16,7 +16,7 @@ WikiMedia Useful Symbols and functions:
 | :
 | Definition
 |-
-| <tag> </tag>
+| \l \g
 | html tag
 |-
 | \l tt\g \l tt \g"
