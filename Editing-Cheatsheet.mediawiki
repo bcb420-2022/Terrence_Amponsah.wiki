@@ -19,7 +19,7 @@ WikiMedia Useful Symbols and functions:
 | <tag> </tag>
 | html tag
 |-
-| "<tt> <tt>"
+| \l tt\g \l tt \g"
 | typewriter font html tag
 |-
 | <string>
