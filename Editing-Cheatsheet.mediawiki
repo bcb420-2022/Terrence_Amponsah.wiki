@@ -28,6 +28,6 @@ WikiMedia Useful Symbols and functions:
 | < u >
 | Underline
 |-
-| =[section name ] =
+| =%section name%=
 | surrounding = signs make a section.
 |}
