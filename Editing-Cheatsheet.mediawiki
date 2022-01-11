@@ -16,10 +16,10 @@ WikiMedia Useful Symbols and functions:
 | :
 | Definition
 |-
-| \l \g
+| <>
 | html tag
 |-
-| \l tt\g \l tt \g"
+| < tt > < tt >
 | typewriter font html tag
 |-
 | \l string\g
