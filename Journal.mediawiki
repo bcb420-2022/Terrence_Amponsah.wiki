@@ -1,0 +1,2 @@
+<h1> BCB420 Course Journal </h1>
+* <a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/Setup_Entry">Initial Set-Up</a>
