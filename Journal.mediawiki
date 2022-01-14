@@ -2,3 +2,5 @@
 __TOC__
 == Unit 1: Basic Course Prep ==
 * <a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/Unit-1-Tasks>Tasks</a>
+--- 
+* <a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/DockeR-Setup>Docker & R Setup </a>
