@@ -1,0 +1,13 @@
+<h1>Setup </h1>
+
+<p>Estimated Time: 30mins</p>
+<p>Taken Hours: 25 mins</p>
+<p>Datetime Started: 2022-01-13</p>
+<p>Datetime Ended: 2022-01-14</p>
+
+<h3> Progress </h3>
+* R & RStudio already downloaded for BCB410.
+* Downloaded and Installed Docker.
+* Followed installation and start-up guide.
+* BCB420 base-image installed on docker and container created.
+* Checked to ensure RStudio starts and allows coding on localhost:8787
