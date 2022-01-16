@@ -1,4 +1,4 @@
-2.3 Task 1:
+## 2.3 Task 1:
 1. Access the student wiki
 2. log in and navigate to your user page.
 3. Create / edit the page, try out and experiment with the Wikitext syntax that this unit covers as you read about the different elements.
