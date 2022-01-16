@@ -13,3 +13,12 @@
 * Category tag.
 * Copyright template {{CC-BY}}
 * Insights! page.
+
+## 4.3 Task 3
+1. Make a link to the insights page (done)
+2. Note: Categories and CC-BY don't seem to with with GitHub wiki.
+3. 
+
+## 5.7 Task 4
+1. Visited the websites on 
+[[Reference Reference]]
