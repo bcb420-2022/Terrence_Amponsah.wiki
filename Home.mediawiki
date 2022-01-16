@@ -8,4 +8,5 @@
 * Email: terrence.amponsah@mail.utoronto.ca
 
 <h3>Course Links </h3>
-<a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/Journal">Journal</a>
+<p><a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/Journal">Journal</a></p>
+<p><a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/Insights">insights!</a></p>
