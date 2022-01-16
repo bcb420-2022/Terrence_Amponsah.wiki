@@ -20,5 +20,23 @@
 3. 
 
 ## 5.7 Task 4
-1. Visited the websites on 
+1. Visited the websites on Plagiarism and Referencing
 [[Reference Reference]]
+
+## 6.3 Task 5
+1. Backup your local hard-drive now.
+
+## 6.4 Task 6
+1. 
+
+## 8.2 Task 7
+1. Read the documents on R mailing list, and creating technical questions and verifiable examples.
+
+## 9.2 Task 8
+1. Read the introductory notes on information sources and concepts regarding bioinformatics.
+
+## 9.4 Task 9
+1. Visit the NAR site:
+    Database Volume 49
+    Web Server Volume 49
+2.
