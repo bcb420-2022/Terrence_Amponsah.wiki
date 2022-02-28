@@ -1,6 +1,8 @@
 <h1> BCB420 Course Journal </h1>
 __TOC__
 == Unit 1: Basic Course Prep ==
-* <a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/Unit-1-Tasks>Tasks</a>
+* <a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/Unit-1-Tasks">Tasks</a>
 --- 
-* <a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/DockeR-Setup>Docker & R Setup </a>
+* <a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/DockeR-Setup">Docker & R Setup </a>
+* <a href="https://github.com/bcb420-2022/Terrence_Amponsah/wiki/J1-Annotation">Journal Entry #1: Annotation Sources</a>
+
