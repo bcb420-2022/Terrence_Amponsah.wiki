@@ -8,7 +8,7 @@
 * The Alliance of Genome Resources database provides information about human genes and orthologous genes from model organisms. 
 2. When and where was it published? Was it published?
 * This database was published in Nucleic Acid Res. (2020).
-{{The Alliance of Genome Resources: Building a Modern Data Ecosystem for Model Organism Databases. 2019. The Alliance of Genome Resources Consortium. Genetics. doi: 10.1534/genetics.119.302523. PMID: 31796553;  PMCID: PMC6893393.}}
+> The Alliance of Genome Resources: Building a Modern Data Ecosystem for Model Organism Databases. 2019. The Alliance of Genome Resources Consortium. Genetics. doi: 10.1534/genetics.119.302523. PMID: 31796553;  PMCID: PMC6893393.
 3. Is this annotation set updated regularly or is it a static source?
 * This set has been updated semi-regularly since it's soft-release in 2017.
 4. Where can I find this data? (link to the download web address or ftp site or publication where it can be found)
