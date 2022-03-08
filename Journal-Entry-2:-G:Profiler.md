@@ -33,6 +33,8 @@
 | Wiki Pathways | TYROBP Causal Network in Microqlia|
 
 5. Which of the 4 Ovarian Cancer Expression Subtypes do you think this list represents?
-
+Due to the top terms of the datasources, I think that this list represents the "Immunoreactive" Subtype of the 4 Ovarian Cancer Expression Subtypes[^1]
 
 6. (Bonus) The top gene returned for this comparison is TFEC (ensembl id: ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+# References: 
+[^1] Network, The Cancer Genome Atlas Research. "Erratum: Integrated genomic analyses of ovarian carcinoma." Nature 490.7419 (2012): 292-292.
