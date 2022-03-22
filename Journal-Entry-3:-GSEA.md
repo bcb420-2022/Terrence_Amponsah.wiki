@@ -18,6 +18,7 @@
 
 2. What is the top gene set returned for the Mesenchymal seb type? What is the top gene set returned for the Immunoreactive subtype?
 * The top gene set returned for the Mesenchymal sub-type is "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION" and the top gene set returned for the Immunoreactive subtype is "HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE"
+
 ||Mesenchymal TopGS|Immunoreactive TopGS|
 |---|---|---|
 |PValue|0.0|0.0|
