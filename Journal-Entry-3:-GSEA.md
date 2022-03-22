@@ -26,7 +26,7 @@
 |NES|2.5378013|-2.958793|
 |FDR|0.0|0.0|
 |# Genes in Leading Edge|144|80|
-|Top Gene|FBN1|PROCR|
+|Top Gene|[FBN1](https://useast.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000166147;r=15:48408313-48645721)|[PROCR](https://useast.ensembl.org/Homo_sapiens/Gene/Summary?db=core;g=ENSG00000101000;r=20:35172072-35216240)|
 
 # References: 
 
