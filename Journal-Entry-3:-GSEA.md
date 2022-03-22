@@ -1,5 +1,5 @@
 # Objective
-* Use GSEA to ___ 
+* Use GSEA to conduct a Preranked Gene Set Enrichment Analysis on a list of mesenchymal and immunoreactive ovarian cancer subtypes.
 # Procedure
 * Read GSEA Docker link about using GSEA with R. 
 * Download GSEA Java GUI Version (v.4.2.3)
@@ -18,6 +18,14 @@
 
 2. What is the top gene set returned for the Mesenchymal seb type? What is the top gene set returned for the Immunoreactive subtype?
 * The top gene set returned for the Mesenchymal sub-type is "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION" and the top gene set returned for the Immunoreactive subtype is "HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE"
+||Mesenchymal TopGS|Immunoreactive TopGS|
+|---|---|---|
+|PValue|0.0|0.0|
+|ES|0.8629147|-0.857996|
+|NES|2.5378013|-2.958793|
+|FDR|0.0|0.0|
+|# Genes in Leading Edge|144|80|
+|Top Gene|FBN1|PROCR|
 
 # References: 
 
