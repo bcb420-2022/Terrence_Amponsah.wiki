@@ -11,13 +11,13 @@
 
 # Results
 1. Explain the reasons for using each of the above parameters.
-** Rank File & Baderlab dataset file - This is a ranked file of the genes which we will be running the GSEA on, and the datasets which we will be using for our analysis it is essential for the analysis.
-** Maximum Geneset Size: 200 - The maximum geneset size is set to eliminate very large genesets which may not be useful for the annotation and analysis that we are doing on our gene set.
-** Minimum Geneset Size: 15 - Raising the minimum geneset size, allows us to eliminate geneset with sizes that are too small which may not be specific or useful for the analysis. 
-** Gene Set Permutation - Gene set permutation is used because we are using a ranked list of genes rather 
+* Rank File & Baderlab dataset file - This is a ranked file of the genes which we will be running the GSEA on, and the datasets which we will be using for our analysis it is essential for the analysis.
+* Maximum Geneset Size: 200 - The maximum geneset size is set to eliminate very large genesets which may not be useful for the annotation and analysis that we are doing on our gene set.
+* Minimum Geneset Size: 15 - Raising the minimum geneset size, allows us to eliminate geneset with sizes that are too small which may not be specific or useful for the analysis. 
+* Gene Set Permutation - Gene set permutation is used because we are using a ranked list of genes rather 
 
 2. What is the top gene set returned for the Mesenchymal seb type? What is the top gene set returned for the Immunoreactive subtype?
-
+* The top gene set returned for the Mesenchymal sub-type is "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION" and the top gene set returned for the Immunoreactive subtype is "HALLMARK_INTERFERON_ALPHA_RESPONSE%MSIGDB_C2%HALLMARK_INTERFERON_ALPHA_RESPONSE"
 
 # References: 
 
