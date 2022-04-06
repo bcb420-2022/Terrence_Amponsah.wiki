@@ -12,6 +12,7 @@
 * Used autoannotate cytoscape app to annotate network and create themes. 
 * Collapsed themes to create theme network.
 * Analyzed 'mrna translation trna' theme.
+* Uploaded the .Rmd, .html, .
 
 # Results
 Can be seen in the A3_TerrenceAmponsah.Rmd file.
